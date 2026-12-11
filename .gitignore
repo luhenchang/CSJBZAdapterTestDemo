@@ -1,0 +1,52 @@
+# ---------- HarmonyOS / DevEco Studio ----------
+/node_modules
+/oh_modules
+**/oh_modules/
+/local.properties
+**/local.properties
+/.idea
+**/.idea/
+**/*.iml
+**/.hvigor/
+**/.hvigorcache/
+**/build/
+.cxx
+**/.cxx/
+**/.test
+/.appanalyzer
+**/.appanalyzer/
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.preview/
+**/.previewBuilder/
+oh-package-lock.json5
+
+# ---------- Android / Gradle ----------
+.gradle/
+**/gradle/
+gradlew
+gradlew.bat
+gradle-wrapper.jar
+captures/
+.externalNativeBuild/
+*.apk
+*.ap_
+*.aab
+*.dex
+output-metadata.json
+google-services.json
+
+# ---------- 签名与证书（不提交敏感文件） ----------
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# ---------- 系统与杂项 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak

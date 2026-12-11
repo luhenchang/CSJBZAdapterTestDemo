@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/InitPage",
+    "pages/SplashPage",
+    "pages/FullPage",
+    "pages/NativePage",
+    "pages/SelfNativePage",
+    "pages/RewardPage"
+  ]
+}

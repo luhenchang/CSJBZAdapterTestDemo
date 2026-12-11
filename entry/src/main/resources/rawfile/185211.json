@@ -1,0 +1,606 @@
+{
+  "ad": [
+    {
+      "reqId": "72635AF7-C63-479-F1D-18E02324C01",
+      "bidId": "1833757402380980224",
+      "dspId": "6666",
+      "cur": "CNY",
+      "orderId": "111995_112051",
+      "renderType": 0,
+      "exp": 90000,
+      "bid": {
+        "price": "9000",
+        "secondPrice": 9100,
+        "purl": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&eventCode=600&customId=ssp&eventTime=__TS__&at=__AT__&price=__PRICE__",
+        "burl": "",
+        "lurl": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendCallBackLog?reqId=72635AF7-C63-479-F1D-18E02324C01&eventCode=601&customId=ssp&eventTime=__TS__&at=__AT__&price=__PRICE__",
+        "auction": {
+          "sortRaise":1,
+          "random":80,
+          "type":3,
+          "isClose":1,
+          "minRate":"53",
+          "secondPrice": 90,
+          "customData": "我来了"
+        }
+      },
+      "event": [
+        {
+          "method": 0,
+          "type": 501,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&eventCode=501&customId=dsp&ts=1726036808943&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 502,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&eventCode=502&customId=dsp&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832&requestuuid=__REQUESTUUID__&src_up_y=__SRC_UP_Y__&mat_down_y=__MAT_DOWN_Y__&mat_down_x=__MAT_DOWN_X__&up_ts=__UP_TS__&src_down_y=__SRC_DOWN_Y__&src_down_x=__SRC_DOWN_X__&action=__ACTION__&adx=__ADX__&ady=__ADY__&src_up_x=__SRC_UP_X__&down_ts=__DOWN_TS__&mat_up_x=__MAT_UP_X__&interactive=__INTERACTIVE__&mat_up_y=__MAT_UP_Y__&ts=1726036808943"
+        },
+        {
+          "method": 0,
+          "type": 520,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&customId=dsp&eventCode=520&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 521,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&customId=dsp&eventCode=521&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 522,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&customId=dsp&eventCode=522&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 523,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&customId=dsp&eventCode=523&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 524,
+          "url": "http://dsp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402355814400&customId=dsp&eventCode=524&campaignId=330176&orderId=112051&orderParentId=111995&creativeId=504126&creativeParentId=504079&materialId=2071&custom=null&sdkUId=09B55506-D8B-C77-4B3-752E45A8832"
+        },
+        {
+          "method": 0,
+          "type": 501,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&eventCode=501&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__"
+        },
+        {
+          "method": 0,
+          "type": 502,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&eventCode=502&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&requestuuid=__REQUESTUUID__&src_up_y=__SRC_UP_Y__&mat_down_y=__MAT_DOWN_Y__&mat_down_x=__MAT_DOWN_X__&up_ts=__UP_TS__&src_down_y=__SRC_DOWN_Y__&src_down_x=__SRC_DOWN_X__&action=__ACTION__&adx=__ADX__&ady=__ADY__&src_up_x=__SRC_UP_X__&down_ts=__DOWN_TS__&mat_up_x=__MAT_UP_X__&interactive=__INTERACTIVE__&mat_up_y=__MAT_UP_Y__&ts=__TS__"
+        },
+        {
+          "method": 0,
+          "type": 520,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&eventCode=520&buyerSpaceId=13831&buyerId=6666&strategyId=157225&spaceId=15289"
+        },
+        {
+          "method": 0,
+          "type": 521,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&eventCode=521&buyerSpaceId=13831&buyerId=6666&strategyId=157225&spaceId=15289"
+        },
+        {
+          "method": 0,
+          "type": 522,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&eventCode=522&buyerSpaceId=13831&buyerId=6666&strategyId=157225&spaceId=15289"
+        },
+        {
+          "method": 0,
+          "type": 523,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&eventCode=523&buyerSpaceId=13831&buyerId=6666&strategyId=157225&spaceId=15289"
+        },
+        {
+          "method": 0,
+          "type": 524,
+          "url": "http://adx-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402389368832&customId=adx&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&eventCode=524&buyerSpaceId=13831&buyerId=6666&strategyId=157225&spaceId=15289"
+        },
+        {
+          "method": 0,
+          "type": 501,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&eventCode=501&customId=ssp&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&bidPrice=4200.0&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 502,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&eventCode=502&customId=ssp&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 530,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&eventCode=530&customId=ssp&spaceId=15288&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 520,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&customId=ssp&spaceId=15288&eventCode=520&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 521,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&customId=ssp&spaceId=15288&eventCode=521&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 522,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&customId=ssp&spaceId=15288&eventCode=522&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 523,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&customId=ssp&spaceId=15288&eventCode=523&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        },
+        {
+          "method": 0,
+          "type": 524,
+          "url": "http://ssp-track.adn-plus.com.cn/api/v1/monitor/sendLog?reqId=72635AF7-C63-479-F1D-18E02324C01&trackId=1833757402435506176&customId=ssp&spaceId=15288&eventCode=524&eventTime=__TS__&oaid=__OAID__&idfa=__IDFA__&said=__SAID__&testType=1"
+        }
+      ],
+      "report": {
+        "csensor": {
+          "type": 2,
+          "acc": 77,
+          "agl": 88,
+          "dut": 99,
+          "dit": "xyz"
+        },
+        "tsensor": {
+          "type": 2,
+          "aglx": 0,
+          "agly": 0,
+          "aglz": 0,
+          "accx": 0,
+          "accy": 0,
+          "accz": 9.8,
+          "sld": {
+            "clk": "22",
+            "shake": "23",
+            "scroll": "24",
+            "turn": "25",
+            "other": "26"
+          }
+        }
+      },
+      "creative": {
+        "cattax": 2,
+        "display": {
+          "ctype": 3,
+          "ext": {
+            "cmd5": "41B0AC9C33DF5419"
+          },
+          "id": "509B45A041B0AC9C33DF5419FCB2F438",
+          "mime": "image/jpeg"
+        },
+        "ext": {}
+      },
+      "native": {
+        "interactionId": "157236",
+        "rotationUpdate": 1,
+        "asset": [
+          {
+            "id": "1001",
+            "image": {
+              "url": "https://img.shetu66.com/2023/06/28/1687937370461783.png",
+              "w": "720",
+              "h": "1280",
+              "type": "3",
+              "placeHolder": ""
+            },
+            "video":null,
+            "title": null
+          },
+          {
+            "id": "2001",
+            "req": 1,
+            "video": {
+              "url": "https://adhub-assc-file.oss-cn-beijing.aliyuncs.com/83627c5cfea69ed2188452a3e2258de8.mp4",
+              "w": "1920",
+              "h": "1080"
+            }
+          }
+        ],
+        "link": {
+          "dwPrompt": 0,
+          "webIntercept": 0,
+          "interactType": 0,
+          "url": "https://render.alipay.com/p/s/i/?scheme=alipays%3A%2F%2Fplatformapi%2Fstartapp%3FsceneCode%3DKF_DYW_KA%26appId%3D20002097%26waitouChInfo%3DHK257835%26spmAB%3Da2609.b103561%26partnerId%3Dcpalhguangtuiapkdef457%26templateId%3DADUniversalGuide_BenefitGuide2%26autoMode%3Dtrue%26spmBizCode%3Dgrowth%26shareUserId%3D2088231746029491%26benefit%3DHK257835%26scene%3DBenefitGuide2",
+          "urlulk": "",
+          "urldw": "http://dsp.adn-plus.com.cn/#/product/dsp/publisher/property/app/create",
+          "urlfb": "alipays://platformapi/startapp?appId=68687805&spmAB=a159.b25648&spmBizCode=Membership&url=https%3A%2F%2Frender.alipay.com%2Fp%2Fyuyan%2F180020380000000023%2Fpoint-sign-in.html%3FsceneCode%3DKF_DYW_KA%26wishPoolSource%3Dxiacu_waitou%26partnerId%3Dcpalhshunfeiapkdef41%26shareUserId%3D2088901940515969%26benefit%3DHK172997%26chInfo%3Dxiacu_waitou&jsmb=BenefitGuide2",
+          "urlmk": "",
+          "weixin://": "123456",
+          "miniid": "121323",
+          "minipath": "www.baidu.com",
+          "miniext": "food",
+          "minicanvas": "weixin://www.baidu.com"
+        },
+        "income": {
+          "lpOptimize": {
+            "random": 100,
+            "url": "http://images.pinduoduo.com/marketing_api/2022-04-10/b37738f5-a835-4150-a21a-183fb3c4584b.jpeg",
+            "showMask": 0,
+            "autoOpen": 1,
+            "autoOpenType": 0,
+            "repeatOpen": 1,
+            "repeatOpenCount": 4,
+            "againOpen": 1,
+            "againOpenTime": 5000
+          }
+        },
+        "dwinfo": {
+          "bundle": "com.youjia",
+          "developer": "youjia",
+          "iconurl": "http://resource.ad-scope.com.cn/bJWGj9P5KTQLvWKERUp89..png",
+          "name": "优加测试应用-Android",
+          "permissionUrl": "http://dsp.adn-plus.com.cn/#/product/dsp/publisher/property/app/create",
+          "policy": "http://dsp.adn-plus.com.cn/#/product/dsp/publisher/property/app/create",
+          "storeUrl": "http://dsp.adn-plus.com.cn/#/product/dsp/publisher/property/app/create",
+          "version": "1.0.0"
+        },
+        "extInteract": {
+          "shake": {
+            "axial": {
+              "normal": "xyz",
+              "cool": "xyz"
+            },
+            "count": {
+              "cool": "",
+              "normal": "1",
+              "passivation": "5"
+            },
+            "endAmplitude": {
+              "cool": "",
+              "normal": "1.01"
+            },
+            "startAmplitude": {
+              "cool": "",
+              "normal": "1.5"
+            }
+          }
+        },
+        "scheme": [
+          {
+            "uid": "100001",
+            "layer": 1,
+            "marginTop": {
+              "size": "0",
+              "reference": "super",
+              "layout": "top"
+            },
+            "marginLeft": {
+              "size": "0",
+              "reference": "super",
+              "layout": "left"
+            },
+            "marginRight": {
+              "size": "0",
+              "reference": "super",
+              "layout": "right"
+            },
+            "marginBottom": {
+              "size": "0",
+              "reference": "super",
+              "layout": "bottom"
+            },
+            "superView": "none",
+            "bgColor": "#00000000",
+            "controlType": "view"
+          },
+          {
+            "uid": "110001",
+            "layer": 1,
+            "marginTop": {
+              "size": "0",
+              "reference": "super",
+              "layout": "top"
+            },
+            "marginLeft": {
+              "size": "0",
+              "reference": "super",
+              "layout": "left"
+            },
+            "marginRight": {
+              "size": "0",
+              "reference": "super",
+              "layout": "right"
+            },
+            "marginBottom": {
+              "size": "0",
+              "reference": "super",
+              "layout": "bottom"
+            },
+            "superView": "100001",
+            "bgColor": "#00000000",
+            "controlType": "video",
+            "isBlur": 1,
+            "assetId": "2001"
+          },
+          {
+            "uid": "130001",
+            "layer": 3,
+            "marginTop": {
+              "size": "5%",
+              "reference": "super",
+              "layout": "top"
+            },
+            "marginLeft": {
+              "size": "20",
+              "reference": "super",
+              "layout": "left"
+            },
+            "height": {
+              "size": "15",
+              "reference": "own",
+              "layout": "height"
+            },
+            "width": {
+              "size": "50%",
+              "reference": "super",
+              "layout": "width"
+            },
+            "superView": "100001",
+            "bgColor": "#00000000",
+            "controlType": "tag",
+            "fontSize": 9,
+            "textColor": "#000000",
+            "textAlign": "left"
+          },
+          {
+            "uid": "140001",
+            "layer": 3,
+            "marginBottom": {
+              "size": "-20",
+              "reference": "super",
+              "layout": "bottom"
+            },
+            "marginRight": {
+              "size": "-20",
+              "reference": "super",
+              "layout": "right"
+            },
+            "height": {
+              "size": "20",
+              "reference": "own",
+              "layout": "height"
+            },
+            "width": {
+              "size": "100",
+              "reference": "own",
+              "layout": "width"
+            },
+            "superView": "100001",
+            "bgColor": "#66888888",
+            "borderRadius": 2,
+            "controlType": "logo",
+            "title": "广告",
+            "fontSize": 9,
+            "textColor": "#DDDDDD",
+            "textAlign": "center"
+          },
+          {
+            "uid": "150001",
+            "layer": 4,
+            "marginLeft": {
+              "size": "8%",
+              "reference": "super",
+              "layout": "left"
+            },
+            "marginRight": {
+              "size": "-8%",
+              "reference": "super",
+              "layout": "right"
+            },
+            "marginBottom": {
+              "size": "-20%",
+              "reference": "super",
+              "layout": "bottom"
+            },
+            "height": {
+              "size": "80",
+              "reference": "own",
+              "layout": "height"
+            },
+            "superView": "100001",
+            "bgColor": "#66888888",
+            "borderRadius": "50%",
+            "borderSize": "1",
+            "borderColor": "#CC888888",
+            "controlType": "region",
+            "bindEvent": "click",
+            "execution": "click",
+            "fontSize": 20,
+            "textColor": "#FFFFFF",
+            "textAlign": "center",
+            "interactiveTitle": {
+              "normal": {
+                "normal": "点击跳转至第三方或详情",
+                "passivation": "点击跳转至第三方或详情",
+                "cool": "点击跳转至第三方或详情"
+              }
+            }
+          },
+          {
+            "borderColor": "#CC888888",
+            "shake": {
+              "startAmplitude": {
+                "normal": "1.2",
+                "cool": "1.9",
+                "passivation": "1.9"
+              },
+              "endAmplitude": {
+                "normal": "1.1",
+                "cool": "1.5",
+                "passivation": "1.5"
+              },
+              "count": {
+                "normal": "1",
+                "cool": "2"
+              }
+            },
+            "borderSize": "1",
+            "interactiveTitle": {
+              "normal": {
+                "normal": "摇动手机",
+                "cool": "摇动手机",
+                "passivation": "摇动手机"
+              },
+              "download": {
+                "normal": "摇动手机",
+                "cool": "摇动手机",
+                "passivation": "摇动手机"
+              }
+            },
+            "passivationType": 1,
+            "layer": "3",
+            "marginRight": {
+              "layout": "right",
+              "reference": "super",
+              "size": "-8%"
+            },
+            "uid": "150002",
+            "bgColor": "#66888888",
+            "interactiveSubTitle": {
+              "normal": {
+                "normal": "跳转至第三方或详情",
+                "cool": "跳转至第三方或详情",
+                "passivation": "跳转至第三方或详情"
+              },
+              "download": {
+                "normal": "下载目标APP",
+                "cool": "下载目标APP",
+                "passivation": "下载目标APP"
+              }
+            },
+            "id": "150002",
+            "coolTime": "43200000",
+            "height": {
+              "layout": "height",
+              "reference": "own",
+              "size": "180"
+            },
+            "execution": "click",
+            "textAlign": "center",
+            "superView": "100001",
+            "textColor": "#FFFFFF",
+            "marginLeft": {
+              "layout": "left",
+              "reference": "super",
+              "size": "8%"
+            },
+            "controlType": "shake",
+            "borderRadius": "50%",
+            "name": "开屏传感器",
+            "passivationTime": "2000",
+            "marginBottom": {
+              "layout": "bottom",
+              "reference": "super",
+              "size": "-20%"
+            },
+            "protectTime": "259200000",
+            "fontSize": 20,
+            "bindEvent": "shake"
+          },
+          {
+            "uid": "160001",
+            "layer": 5,
+            "marginBottom": {
+              "size": "-20",
+              "reference": "super",
+              "layout": "bottom"
+            },
+            "marginLeft": {
+              "size": "20",
+              "reference": "super",
+              "layout": "left"
+            },
+            "width": {
+              "size": "70%",
+              "reference": "super",
+              "layout": "width"
+            },
+            "superView": "100001",
+            "bgColor": "#00000000",
+            "controlType": "appinfo",
+            "bindEvent": "click",
+            "execution": "appinfo",
+            "fontSize": 12,
+            "textColor": "#888888",
+            "textAlign": "left"
+          },
+          {
+            "uid": "120001",
+            "layer": 10,
+            "marginTop": {
+              "size": "10%",
+              "reference": "super",
+              "layout": "top"
+            },
+            "marginRight": {
+              "size": "-5%",
+              "reference": "super",
+              "layout": "right"
+            },
+            "height": {
+              "size": "30",
+              "reference": "own",
+              "layout": "height"
+            },
+            "width": {
+              "size": "70",
+              "reference": "own",
+              "layout": "width"
+            },
+            "superView": "100001",
+            "bgColor": "#66888888",
+            "borderRadius": "50%",
+            "borderSize": "1",
+            "borderColor": "#CC888888",
+            "controlType": "capsuleclose",
+            "bindEvent": "click",
+            "execution": "close",
+            "title": "跳过",
+            "fontSize": 15,
+            "textColor": "#FFFFFF",
+            "textAlign": "center",
+            "countDownTime": 15000
+          }
+        ],
+        "schemeId": "13",
+        "optimize": [],
+        "speed": {}
+      },
+      "mcb": {
+        "ncb": 0,
+        "dpUrl": "hap://app/com.example.target/EntryAbility",
+        "ldUrl": "https://example.com/landing",
+        "dwUrl": "https://cdn.example.com/app.hap",
+        "miniId": "wx1234567890abcdef",
+        "miniPath": "pages/index/index",
+        "iUrl": "https://cdn.example.com/creative.jpg",
+        "vUrl": "https://cdn.example.com/creative.mp4",
+        "pkg": "com.example.target",
+        "appName": "示例应用",
+        "developer": "示例开发者有限公司",
+        "crid": "crid_20260916_001",
+        "title": "素材标题",
+        "desc": "素材描述",
+        "orderId": "order_10086"
+      }
+    }
+  ],
+  "ext": {
+    "updateCfg": true,
+    "updateTime": 1726036808943,
+    "blackInfo": {
+      "version": "110001",
+      "list": [
+        "alipays://platformapi"
+      ]
+    },
+    "checkSensor": 1
+  },
+  "s2s": {
+    "reqId": "72635AF7-C63-479-F1D-18E02324D31",
+    "spaceId": "15289"
+  }
+}
