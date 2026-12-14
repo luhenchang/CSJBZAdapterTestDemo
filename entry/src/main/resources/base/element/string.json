@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "穿山甲聚合演示"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "穿山甲 GroMore 配置与初始化"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "穿山甲聚合"
+    },
+    {
+      "name": "permission_wifi_reason",
+      "value": "用于广告投放时读取 Wi-Fi 信息，以优化广告匹配和转化效果"
+    },
+    {
+      "name": "permission_location_reason",
+      "value": "用于广告投放时获取地理位置，以优化附近广告的匹配和转化效果"
+    },
+    {
+      "name": "permission_oaid_reason",
+      "value": "用于广告投放时获取 OAID，以优化广告匹配、频控和转化效果"
+    }
+  ]
+}

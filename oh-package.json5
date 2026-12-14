@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.1",
+  "description": "CSJBZAdapterTestDemo：以 HAR 形式集成 @beizi/adapter_biz 的 GroMore 自定义 Adapter 测试工程",
+  "dependencies": {
+    "@csj/openadsdk": "7.7.0",
+    "@csj/adapter_ks": "3.0.6-7"
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.24",
+    "@ohos/hamock": "1.0.0"
+  },
+  "dynamicDependencies": {}
+}

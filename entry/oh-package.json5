@@ -1,0 +1,12 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "CSJBZAdapterTestDemo 入口模块，依赖已打包的 adapter_biz.har",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@csj/openadsdk": "7.7.0",
+    "@beizi/adapter_biz": "file:./libs/adapter_biz.har"
+  }
+}
